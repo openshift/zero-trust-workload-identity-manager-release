@@ -8,7 +8,7 @@ metadata:
     pipelinesascode.tekton.dev/cancel-in-progress: "false"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
     pipelinesascode.tekton.dev/on-cel-expression: event == "push" && target_branch
-      == "release-1.1" && (".tekton/spiffe-csi-driver-0-2-13-push.yaml".pathChanged()
+      == "release-1.2" && (".tekton/spiffe-csi-driver-0-2-13-push.yaml".pathChanged()
       || "Containerfile.spiffe-spiffe-csi".pathChanged() || "spiffe-spiffe-csi".pathChanged())
   creationTimestamp: null
   labels:

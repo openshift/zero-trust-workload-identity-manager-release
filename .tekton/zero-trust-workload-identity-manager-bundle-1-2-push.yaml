@@ -8,14 +8,15 @@ metadata:
     pipelinesascode.tekton.dev/cancel-in-progress: "false"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
     pipelinesascode.tekton.dev/on-cel-expression: event == "push" && target_branch
-      == "release-1.1"  && (".tekton/spiffe-spire-oidc-discovery-provider-1-14-9-push.yaml".pathChanged()
-      || "Containerfile.spire-oidc-discovery-provider".pathChanged() || "spiffe-spire".pathChanged())
+      == "release-1.2" && (".tekton/zero-trust-workload-identity-manager-bundle-1-2-push.yaml".pathChanged()
+      || "Containerfile.zero-trust-workload-identity-manager.bundle".pathChanged() || "images_digest.conf".pathChanged()
+      || "hack/bundle/render_templates.sh".pathChanged() || "zero-trust-workload-identity-manager".pathChanged())
   creationTimestamp: null
   labels:
-    appstudio.openshift.io/application: spiffe-spire-oidc-discovery-provider-1-14-9
-    appstudio.openshift.io/component: spiffe-spire-oidc-discovery-provider-1-14-9
+    appstudio.openshift.io/application: zero-trust-workload-identity-manager-bundle-1-2
+    appstudio.openshift.io/component: zero-trust-workload-identity-manager-bundle-1-2
     pipelines.appstudio.openshift.io/type: build
-  name: spiffe-spire-oidc-discovery-provider-1-14-9-on-push
+  name: zero-trust-workload-identity-manager-bundle-1-2-on-push
   namespace: zero-trust-workload-tenant
 spec:
   params:
@@ -24,22 +25,22 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/zero-trust-workload-tenant/spiffe-spire-oidc-discovery-provider-1-14-9/spiffe-spire-oidc-discovery-provider-1-14-9:{{revision}}
+    value: quay.io/redhat-user-workloads/zero-trust-workload-tenant/zero-trust-workload-identity-manager-bundle-1-2/zero-trust-workload-identity-manager-bundle-1-2:{{revision}}
   - name: dockerfile
-    value: Containerfile.spire-oidc-discovery-provider
+    value: Containerfile.zero-trust-workload-identity-manager.bundle
   - name: path-context
     value: .
   - name: build-args
     value:
-      - RELEASE_VERSION=v1.14.9
+      - RELEASE_VERSION=v1.2.0
       - COMMIT_SHA={{revision}}
       - SOURCE_URL={{source_url}}
   - name: prefetch-input
-    value: '{"type": "gomod", "path": "spiffe-spire"}'
+    value: '{"type": "gomod", "path": "."}'
   pipelineRef:
-    name: multi-arch-build-pipeline
+    name: single-arch-build-pipeline
   taskRunTemplate:
-    serviceAccountName: build-pipeline-spiffe-spire-oidc-discovery-provider-1-14-9
+    serviceAccountName: build-pipeline-zero-trust-workload-identity-manager-bundle-1-2
   workspaces:
   - name: git-auth
     secret:

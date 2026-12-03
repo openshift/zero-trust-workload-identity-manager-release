@@ -9,7 +9,7 @@ metadata:
     pipelinesascode.tekton.dev/cancel-in-progress: "true"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
     pipelinesascode.tekton.dev/on-cel-expression: event == "pull_request" && target_branch
-      == "release-1.1" && (".tekton/spiffe-helper-0-11-0-pull-request.yaml".pathChanged()
+      == "release-1.2" && (".tekton/spiffe-helper-0-11-0-pull-request.yaml".pathChanged()
       || "Containerfile.spiffe-spiffe-helper".pathChanged() || "spiffe-spiffe-helper".pathChanged())
   creationTimestamp: null
   labels:
