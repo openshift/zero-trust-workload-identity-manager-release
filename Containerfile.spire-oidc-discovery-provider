@@ -17,7 +17,7 @@ RUN go build -o bin/oidc-discovery-provider -ldflags '-w -s' -tags ${GO_BUILD_TA
 
 # Stage 2: Minimal runtime image
 #using latest UBI image from registry.redhat.io
-FROM registry.redhat.io/ubi9/ubi-minimal:9.8-1792742033
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796253014
 
 ARG RELEASE_VERSION
 ARG COMMIT_SHA
@@ -43,6 +43,6 @@ LABEL com.redhat.component="oidc-discovery-provider-container" \
       io.openshift.build.commit.url="${SOURCE_URL}/commit/${COMMIT_SHA}" \
       io.k8s.display-name="OIDC Discovery Provider" \
       io.k8s.description="Container for OIDC Discovery Provider to expose SPIFFE identities via standard OIDC interfaces" \
-      cpe="cpe:/a:redhat:zero_trust_workload_identity_manager:1.1::el9"
+      cpe="cpe:/a:redhat:zero_trust_workload_identity_manager:1.2::el9"
 
 ENTRYPOINT ["/oidc-discovery-provider"]

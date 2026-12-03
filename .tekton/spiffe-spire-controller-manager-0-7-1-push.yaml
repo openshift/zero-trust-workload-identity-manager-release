@@ -4,19 +4,18 @@ metadata:
   annotations:
     build.appstudio.openshift.io/repo: https://github.com/openshift/zero-trust-workload-identity-manager-release?rev={{revision}}
     build.appstudio.redhat.com/commit_sha: '{{revision}}'
-    build.appstudio.redhat.com/pull_request_number: '{{pull_request_number}}'
     build.appstudio.redhat.com/target_branch: '{{target_branch}}'
-    pipelinesascode.tekton.dev/cancel-in-progress: "true"
+    pipelinesascode.tekton.dev/cancel-in-progress: "false"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
-    pipelinesascode.tekton.dev/on-cel-expression: event == "pull_request" && target_branch
-      == "release-1.1" && (".tekton/spiffe-spire-controller-manager-0-6-6-pull-request.yaml".pathChanged()
+    pipelinesascode.tekton.dev/on-cel-expression: event == "push" && target_branch
+      == "release-1.2" && (".tekton/spiffe-spire-controller-manager-0-7-1-push.yaml".pathChanged()
       || "Containerfile.spiffe-spire-controller-manager".pathChanged() || "spiffe-spire-controller-manager".pathChanged())
   creationTimestamp: null
   labels:
-    appstudio.openshift.io/application: spiffe-spire-controller-manager-0-6-6
-    appstudio.openshift.io/component: spiffe-spire-controller-manager-0-6-6
+    appstudio.openshift.io/application: spiffe-spire-controller-manager-0-7-1
+    appstudio.openshift.io/component: spiffe-spire-controller-manager-0-7-1
     pipelines.appstudio.openshift.io/type: build
-  name: spiffe-spire-controller-manager-0-6-6-on-pull-request
+  name: spiffe-spire-controller-manager-0-7-1-on-push
   namespace: zero-trust-workload-tenant
 spec:
   params:
@@ -25,16 +24,14 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/zero-trust-workload-tenant/spiffe-spire-controller-manager-0-6-6/spiffe-spire-controller-manager-0-6-6:on-pr-{{revision}}
-  - name: image-expires-after
-    value: 5d
+    value: quay.io/redhat-user-workloads/zero-trust-workload-tenant/spiffe-spire-controller-manager-0-7-1/spiffe-spire-controller-manager-0-7-1:{{revision}}
   - name: dockerfile
     value: Containerfile.spiffe-spire-controller-manager
   - name: path-context
     value: .
   - name: build-args
     value:
-      - RELEASE_VERSION=v0.6.6
+      - RELEASE_VERSION=v0.7.1
       - COMMIT_SHA={{revision}}
       - SOURCE_URL={{source_url}}
   - name: prefetch-input
@@ -42,7 +39,7 @@ spec:
   pipelineRef:
     name: multi-arch-build-pipeline
   taskRunTemplate:
-    serviceAccountName: build-pipeline-spiffe-spire-controller-manager-0-6-6
+    serviceAccountName: build-pipeline-spiffe-spire-controller-manager-0-7-1
   workspaces:
   - name: git-auth
     secret:

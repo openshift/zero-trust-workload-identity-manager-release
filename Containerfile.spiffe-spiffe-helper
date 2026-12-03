@@ -18,7 +18,7 @@ RUN go build -o bin/spiffe-helper -ldflags "-w -s" -tags ${GO_BUILD_TAGS} cmd/sp
 
 # Final runtime image: minimal RHEL 9 image
 #using latest UBI image from registry.redhat.io
-FROM registry.redhat.io/ubi9/ubi-minimal:9.8-1792742033
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796253014
 
 # Konflux build metadata
 ARG RELEASE_VERSION
@@ -45,6 +45,6 @@ LABEL name="zero-trust-workload-identity-manager/spiffe-helper-rhel9" \
       io.openshift.build.commit.id="${COMMIT_SHA}" \
       io.openshift.build.source-location="${SOURCE_URL}" \
       io.openshift.build.commit.url="${SOURCE_URL}/commit/${COMMIT_SHA}" \
-      cpe="cpe:/a:redhat:zero_trust_workload_identity_manager:1.1::el9"
+      cpe="cpe:/a:redhat:zero_trust_workload_identity_manager:1.2::el9"
 
 ENTRYPOINT ["/spiffe-helper"]
