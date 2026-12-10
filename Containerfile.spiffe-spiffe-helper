@@ -18,7 +18,7 @@ RUN go build -o bin/spiffe-helper -ldflags "-w -s" -tags ${GO_BUILD_TAGS} cmd/sp
 
 # Final runtime image: minimal RHEL 9 image
 #using latest UBI image from registry.redhat.io
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796253014
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796805199
 
 # Konflux build metadata
 ARG RELEASE_VERSION
