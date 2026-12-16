@@ -1,5 +1,5 @@
 ---
-image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:29d7dfdd9ccaea0312883ec7dd4ebcf189662d6c6175a1353984c36d58b4572a
+image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:e933e53a6cb857c7b045ec073ab5f715551f549262c8bf9c753b5f7ef365cc49
 name: zero-trust-workload-identity-manager.v1.2.0
 package: openshift-zero-trust-workload-identity-manager
 properties:
@@ -258,8 +258,8 @@ properties:
         ]
       capabilities: Basic Install
       console.openshift.io/disable-operand-delete: "true"
-      containerImage: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:6fcfb5705807b91715cd1f14c1a41df3e5d4bb58d353417369ee468b1cd61f7b
-      createdAt: 2026-12-11T07:59:55
+      containerImage: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
+      createdAt: 2026-12-16T11:24:50
       features.operators.openshift.io/cnf: "false"
       features.operators.openshift.io/cni: "false"
       features.operators.openshift.io/csi: "true"
@@ -345,22 +345,22 @@ properties:
     provider:
       name: Red Hat
 relatedImages:
-- image: registry.redhat.io/openshift4/ose-csi-node-driver-registrar-rhel9@sha256:d5302a89821c620c1487490646f32f22395163147cdc02e733f5798cb23f2c27
+- image: registry.redhat.io/openshift5/ose-csi-node-driver-registrar-rhel9@sha256:94a3cfbc254a587215f7f95d0e3a56fb7cc146f1210e6fc6e669ba1bce89fd28
   name: node-driver-registrar
-- image: registry.redhat.io/ubi9@sha256:7e9e550cff08de263c70e4808b5d93d3cc9efd371e23e5ef2700919896696609
+- image: registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:26454815ccdf6b0afb8d456e9cc5ff24c07fa6bb5e928459d75b551a5015e2f3
   name: spiffe-csi-init-container
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-csi-driver-rhel9@sha256:40db3c8e6787bf181d1ac8376d5b0f454fc43038a85f872c474ef13f23ed25d9
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-csi-driver-rhel9@sha256:18ef500687dee42c5af2a9bd5bb346e4fa0211f63dfaafa21ddc86c668d7a0ba
   name: spiffe-csi-driver
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-agent-rhel9@sha256:f874ae07f7783d1aa295068a5c239de4dcbb615a7634c605c6bceaf8e624f947
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-agent-rhel9@sha256:3be3d54ea1536fbb9f7642e69585a2535e8b0d35b68a7e3ad898faefd51558d1
   name: spire-agent
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-controller-manager-rhel9@sha256:d57986c751853f26d4d578875016f734b6cefc990f5e531b6fa825892c023f60
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-controller-manager-rhel9@sha256:1bbc576b55c496325ecf4e362e53407b9db150756d955811b69e0b0c83edffb9
   name: spire-controller-manager
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-oidc-discovery-provider-rhel9@sha256:9232788a69d2995d9fc483774326bf71fb16751d5ea0f7420f8e8899333b4b3e
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-oidc-discovery-provider-rhel9@sha256:414ff4073707b5c6b40975afa84372426edae7d61ce266dbb12450a55099d958
   name: spire-oidc-discovery-provider
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-server-rhel9@sha256:601a9975b9bd18b5ecc483b8ed45478faad082c8306c2c5b825c83371467cccf
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-server-rhel9@sha256:5eb257e2c4f5bc98c2ea28de56590047ec6d1a8c64061e5bf6d5297ab9a4ce77
   name: spire-server
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:29d7dfdd9ccaea0312883ec7dd4ebcf189662d6c6175a1353984c36d58b4572a
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:e933e53a6cb857c7b045ec073ab5f715551f549262c8bf9c753b5f7ef365cc49
   name: ""
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:6fcfb5705807b91715cd1f14c1a41df3e5d4bb58d353417369ee468b1cd61f7b
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
   name: ""
 schema: olm.bundle
