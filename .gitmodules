@@ -17,4 +17,4 @@
 [submodule "spiffe-spiffe-helper"]
 	path = spiffe-spiffe-helper
 	url = https://github.com/openshift/spiffe-spiffe-helper.git
-	branch = release/0.11.x
+	branch = release/0.12.0
