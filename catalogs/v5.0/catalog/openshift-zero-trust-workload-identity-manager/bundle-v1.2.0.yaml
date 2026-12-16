@@ -1,5 +1,5 @@
 ---
-image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:e933e53a6cb857c7b045ec073ab5f715551f549262c8bf9c753b5f7ef365cc49
+image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:7b2ebaa6c27b8351be481d5c979428e3aea10d513d7456ca7f65cb6cb534a2b7
 name: zero-trust-workload-identity-manager.v1.2.0
 package: openshift-zero-trust-workload-identity-manager
 properties:
@@ -259,7 +259,7 @@ properties:
       capabilities: Basic Install
       console.openshift.io/disable-operand-delete: "true"
       containerImage: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
-      createdAt: 2026-12-16T11:24:50
+      createdAt: 2026-12-16T19:01:55
       features.operators.openshift.io/cnf: "false"
       features.operators.openshift.io/cni: "false"
       features.operators.openshift.io/csi: "true"
@@ -359,7 +359,7 @@ relatedImages:
   name: spire-oidc-discovery-provider
 - image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-server-rhel9@sha256:5eb257e2c4f5bc98c2ea28de56590047ec6d1a8c64061e5bf6d5297ab9a4ce77
   name: spire-server
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:e933e53a6cb857c7b045ec073ab5f715551f549262c8bf9c753b5f7ef365cc49
+- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:7b2ebaa6c27b8351be481d5c979428e3aea10d513d7456ca7f65cb6cb534a2b7
   name: ""
 - image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
   name: ""
