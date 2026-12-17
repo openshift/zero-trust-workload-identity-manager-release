@@ -1,5 +1,5 @@
 ---
-image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:7b2ebaa6c27b8351be481d5c979428e3aea10d513d7456ca7f65cb6cb534a2b7
+image: registry.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:1fbcf8bde48cb87c5aa6171e99a3b22ee1a4ae7f130b7000ab34ed6718719f05
 name: zero-trust-workload-identity-manager.v1.2.0
 package: openshift-zero-trust-workload-identity-manager
 properties:
@@ -258,8 +258,8 @@ properties:
         ]
       capabilities: Basic Install
       console.openshift.io/disable-operand-delete: "true"
-      containerImage: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
-      createdAt: 2026-12-16T19:01:55
+      containerImage: registry.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
+      createdAt: 2026-12-17T17:26:57
       features.operators.openshift.io/cnf: "false"
       features.operators.openshift.io/cni: "false"
       features.operators.openshift.io/csi: "true"
@@ -349,18 +349,18 @@ relatedImages:
   name: node-driver-registrar
 - image: registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:26454815ccdf6b0afb8d456e9cc5ff24c07fa6bb5e928459d75b551a5015e2f3
   name: spiffe-csi-init-container
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-csi-driver-rhel9@sha256:18ef500687dee42c5af2a9bd5bb346e4fa0211f63dfaafa21ddc86c668d7a0ba
+- image: registry.redhat.io/zero-trust-workload-identity-manager/spiffe-csi-driver-rhel9@sha256:18ef500687dee42c5af2a9bd5bb346e4fa0211f63dfaafa21ddc86c668d7a0ba
   name: spiffe-csi-driver
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-agent-rhel9@sha256:3be3d54ea1536fbb9f7642e69585a2535e8b0d35b68a7e3ad898faefd51558d1
+- image: registry.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-agent-rhel9@sha256:3be3d54ea1536fbb9f7642e69585a2535e8b0d35b68a7e3ad898faefd51558d1
   name: spire-agent
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-controller-manager-rhel9@sha256:1bbc576b55c496325ecf4e362e53407b9db150756d955811b69e0b0c83edffb9
+- image: registry.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-controller-manager-rhel9@sha256:1bbc576b55c496325ecf4e362e53407b9db150756d955811b69e0b0c83edffb9
   name: spire-controller-manager
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-oidc-discovery-provider-rhel9@sha256:414ff4073707b5c6b40975afa84372426edae7d61ce266dbb12450a55099d958
+- image: registry.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-oidc-discovery-provider-rhel9@sha256:414ff4073707b5c6b40975afa84372426edae7d61ce266dbb12450a55099d958
   name: spire-oidc-discovery-provider
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-server-rhel9@sha256:5eb257e2c4f5bc98c2ea28de56590047ec6d1a8c64061e5bf6d5297ab9a4ce77
+- image: registry.redhat.io/zero-trust-workload-identity-manager/spiffe-spire-server-rhel9@sha256:5eb257e2c4f5bc98c2ea28de56590047ec6d1a8c64061e5bf6d5297ab9a4ce77
   name: spire-server
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:7b2ebaa6c27b8351be481d5c979428e3aea10d513d7456ca7f65cb6cb534a2b7
+- image: registry.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-operator-bundle@sha256:1fbcf8bde48cb87c5aa6171e99a3b22ee1a4ae7f130b7000ab34ed6718719f05
   name: ""
-- image: registry.stage.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
+- image: registry.redhat.io/zero-trust-workload-identity-manager/zero-trust-workload-identity-manager-rhel9@sha256:978e0a3c3f27036d6a07880de3b18e342141df7fb4e4ce7a5de54ca1d4548bee
   name: ""
 schema: olm.bundle
